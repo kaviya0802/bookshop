@@ -41,14 +41,24 @@ async function runTasks() {
     await wait(1000);
 
     // --------------------
-    // Task 9: Delete review
+    // Task 5: Get review for screenshot
     // --------------------
+    console.log("\nTask 5: Get review");
+    let getReview = await axios.get(`${BASE}/review/111`);
+    console.log(getReview.data);
+    await wait(1000);
+
+    // --------------------
+    // Task 9: Delete review (comment out for screenshots)
+    // --------------------
+    /*
     console.log("\nTask 9: Delete review");
     let delReview = await axios.delete(`${BASE}/review/111`, {
       headers: { Authorization: token }
     });
     console.log(delReview.data);
     await wait(1000);
+    */
 
     // --------------------
     // Task 10: Get all books using async/await
@@ -87,6 +97,7 @@ async function runTasks() {
     // Task 14: Project submission (GitHub link)
     // --------------------
     console.log("\nTask 14: Submit project GitHub Link manually in your portal.");
+    
   } catch (err) {
     console.log("Error:", err.response ? err.response.data : err.message);
   }
