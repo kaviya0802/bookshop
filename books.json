@@ -1,1 +1,5 @@
-[{"isbn":"111","title":"Book One","author":"Author A","review":""},{"isbn":"222","title":"Book Two","author":"Author B","review":"Average book."},{"isbn":"333","title":"Book Three","author":"Author A","review":"Excellent!"}]
+[
+  { "isbn": "111", "title": "Book One", "author": "Author A", "review": "Good book." },
+  { "isbn": "222", "title": "Book Two", "author": "Author B", "review": "Average book." },
+  { "isbn": "333", "title": "Book Three", "author": "Author A", "review": "Excellent!" }
+]
